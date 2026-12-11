@@ -1,0 +1,242 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Gusman, Jacob": {
+      "orcid": "0000-0003-4605-9246",
+      "affiliations": [
+        {
+          "name": "Brown University",
+          "identifier": "https://ror.org/05gq02987",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Providence VA Medical Center",
+          "identifier": "https://ror.org/041m0cc93",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Beckman, Zoe": {},
+    "Singer-Clark, Tyler": {
+      "orcid": "0000-0001-8636-5075",
+      "affiliations": [
+        {
+          "name": "Center for Neurotechnology and Neurorecovery, Department of Neurology, Massachusetts General Hospital, Boston, MA, USA"
+        }
+      ]
+    },
+    "Paulk, Angelique": {
+      "orcid": "0000-0002-4413-3417",
+      "affiliations": [
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Harvard University",
+          "identifier": "https://ror.org/03vek6s52",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Kapitonava, Anastasia": {
+      "orcid": "0009-0000-1319-1932",
+      "affiliations": [
+        {
+          "name": "Center for Neurotechnology and Neurorecovery, Department of Neurology, Massachusetts General Hospital, Boston, MA, USA"
+        }
+      ]
+    },
+    "Hosman, Tommy": {
+      "orcid": "0000-0003-4945-3708",
+      "affiliations": [
+        {
+          "name": "Brown University",
+          "identifier": "https://ror.org/05gq02987",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Providence VA Medical Center",
+          "identifier": "https://ror.org/041m0cc93",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Allcroft, Shane": {
+      "orcid": "0000-0002-7903-5091",
+      "affiliations": [
+        {
+          "name": "School of Engineering, Brown University, Providence, RI, USA"
+        },
+        {
+          "name": "VA Center for Neurorestoration and Neurotechnology, VA Providence Healthcare, Providence, RI, USA"
+        }
+      ]
+    },
+    "Acosta, Alexander": {
+      "orcid": "0009-0007-0352-8029",
+      "affiliations": [
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Nicolas, Claire": {
+      "orcid": "0000-0002-7761-3943",
+      "affiliations": [
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Rubin, Daniel": {
+      "orcid": "0000-0001-6982-9587",
+      "affiliations": [
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Harvard University",
+          "identifier": "https://ror.org/03vek6s52",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Donoghue, John": {
+      "orcid": "0000-0002-9394-6940",
+      "affiliations": [
+        {
+          "name": "School of Engineering, Brown University, Providence, RI, USA"
+        },
+        {
+          "name": "Carney Institute for Brain Science, Brown University, Providence, RI, USA"
+        },
+        {
+          "name": "Department of Neuroscience, Brown University, Providence, RI, USA"
+        }
+      ]
+    },
+    "Vargas-Irwin, Carlos": {
+      "orcid": "0000-0002-3526-3754",
+      "affiliations": [
+        {
+          "name": "Brown University",
+          "identifier": "https://ror.org/05gq02987",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Providence VA Medical Center",
+          "identifier": "https://ror.org/041m0cc93",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Hochberg, Leigh": {
+      "orcid": "0000-0003-0261-2273",
+      "affiliations": [
+        {
+          "name": "Providence VA Medical Center",
+          "identifier": "https://ror.org/041m0cc93",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Brown University",
+          "identifier": "https://ror.org/05gq02987",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Harvard University",
+          "identifier": "https://ror.org/03vek6s52",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.37pvmcw08",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1073/pnas.2537457123",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.64898/2026.04.24.720491",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001422",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001422",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data from: Observation-related activity in the human motor cortex increases with effector anthropomorphicity",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "889 MB (23 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Intracortical single-unit firing-rate recordings (20 ms bins, 50 Hz) from two participants in the BrainGate2 pilot clinical trial. Recordings were made during Jittered Dots, Naive Jittered Dots, and Virtual Effector observation and attempted-movement tasks. The data accompany a study showing that observation-related activity in human motor cortex increases with effector anthropomorphicity. This BIDS iEEG derivative includes trial events and ARS ratings, and totals about 15.5 hours across 9 sessions.",
+  "methods_description": "Offline spike-sorted single-unit activity from intracortical arrays in motor cortex (areas 6d and 6v for one participant) was binned at 20 ms and converted from Dryad .mat files to BrainVision format. Trial presentation, go and hold events, and ARS ratings are stored in events files.",
+  "keywords": [
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "single-unit activity"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "action observation"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "BrainGate2"
+    },
+    {
+      "term": "iEEG"
+    }
+  ],
+  "source_hash": "347a8918343f42f90b00df9f8af9ac1c92db9c5faa393b91c880f0aa6912d9f4"
+}
