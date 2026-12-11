@@ -1,1 +1,45 @@
-/annex/objects/SHA256E-s966--f8752c4e7d48389f570f833957b29450bbdf48d9b43c1f5da4fc2af5aef08cf5.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; Created for NEMAR BIDS iEEG archive (scrubbed)
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-T17_ses-ve01_task-virtualeffector_acq-area6v_ieeg.eeg
+MarkerFile=sub-T17_ses-ve01_task-virtualeffector_acq-area6v_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=29
+SamplingInterval=20000.000000
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=UNIT6V001,,1,
+Ch2=UNIT6V002,,1,
+Ch3=UNIT6V003,,1,
+Ch4=UNIT6V004,,1,
+Ch5=UNIT6V005,,1,
+Ch6=UNIT6V006,,1,
+Ch7=UNIT6V007,,1,
+Ch8=UNIT6V008,,1,
+Ch9=UNIT6V009,,1,
+Ch10=UNIT6V010,,1,
+Ch11=UNIT6V011,,1,
+Ch12=UNIT6V012,,1,
+Ch13=UNIT6V013,,1,
+Ch14=UNIT6V014,,1,
+Ch15=UNIT6V015,,1,
+Ch16=UNIT6V016,,1,
+Ch17=UNIT6V017,,1,
+Ch18=UNIT6V018,,1,
+Ch19=UNIT6V019,,1,
+Ch20=UNIT6V020,,1,
+Ch21=UNIT6V021,,1,
+Ch22=UNIT6V022,,1,
+Ch23=UNIT6V023,,1,
+Ch24=UNIT6V024,,1,
+Ch25=UNIT6V025,,1,
+Ch26=UNIT6V026,,1,
+Ch27=UNIT6V027,,1,
+Ch28=UNIT6V028,,1,
+Ch29=UNIT6V029,,1,
