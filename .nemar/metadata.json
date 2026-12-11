@@ -1,6 +1,11 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Data from: Observation-related activity in the human motor cortex increases with effector anthropomorphicity",
+  "description": "Intracortical single-unit firing-rate recordings (20 ms bins, 50 Hz) from two participants in the BrainGate2 pilot clinical trial. Recordings were made during Jittered Dots, Naive Jittered Dots, and Virtual Effector observation and attempted-movement tasks, and were used to study how observation-related activity in human motor cortex varies with effector anthropomorphicity. The BIDS iEEG derivative contains 11 recordings across 9 sessions, about 15.5 hours in total, with trial events and ratings.",
+  "methods_description": "Offline spike-sorted single-unit activity was recorded with intracortical arrays (including areas 6d and 6v in participant T17) during observation and attempted-movement tasks. Firing rates were binned at 20 ms (50 Hz) and converted from MATLAB files to BrainVision format, with trial presentation, go, and hold events and ARS ratings exported to events.tsv files.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Gusman, Jacob": {
       "orcid": "0000-0003-4605-9246",
@@ -165,57 +170,9 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5061/dryad.37pvmcw08",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1073/pnas.2537457123",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.64898/2026.04.24.720491",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001422",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001422",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Data from: Observation-related activity in the human motor cortex increases with effector anthropomorphicity",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "resource_type_specific": "iEEG Dataset",
-  "sizes": [
-    "889 MB (23 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "Intracortical single-unit firing-rate recordings (20 ms bins, 50 Hz) from two participants in the BrainGate2 pilot clinical trial. Recordings were made during Jittered Dots, Naive Jittered Dots, and Virtual Effector observation and attempted-movement tasks. The data accompany a study showing that observation-related activity in human motor cortex increases with effector anthropomorphicity. This BIDS iEEG derivative includes trial events and ARS ratings, and totals about 15.5 hours across 9 sessions.",
-  "methods_description": "Offline spike-sorted single-unit activity from intracortical arrays in motor cortex (areas 6d and 6v for one participant) was binned at 20 ms and converted from Dryad .mat files to BrainVision format. Trial presentation, go and hold events, and ARS ratings are stored in events files.",
   "keywords": [
     {
-      "term": "intracortical recording"
+      "term": "intracortical recordings"
     },
     {
       "term": "single-unit activity"
@@ -238,5 +195,49 @@
       "term": "iEEG"
     }
   ],
-  "source_hash": "347a8918343f42f90b00df9f8af9ac1c92db9c5faa393b91c880f0aa6912d9f4"
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.37pvmcw08",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1073/pnas.2537457123",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.64898/2026.04.24.720491",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001422",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001422",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "889 MB (23 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "source_hash": "0c8dcdcdf54cadd4042f47988caa8b87097bc0bb7e7d0939e78aa6a5db5cb83b"
 }
