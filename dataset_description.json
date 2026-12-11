@@ -1,0 +1,49 @@
+{
+  "Name": "Data from: Observation-related activity in the human motor cortex increases with effector anthropomorphicity",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "BrainGate2 Single-Unit Anthropomorphicity Pipeline (Gusman et al., 2026)",
+      "Description": "Offline spike-sorted single-unit firing rates binned at 20 ms (50 Hz) as released in Dryad doi:10.5061/dryad.37pvmcw08."
+    },
+    {
+      "Name": "NEMAR BIDS-iEEG Converter",
+      "Version": "1.0.0"
+    }
+  ],
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Gusman, Jacob",
+    "Beckman, Zoe",
+    "Singer-Clark, Tyler",
+    "Paulk, Angelique",
+    "Kapitonava, Anastasia",
+    "Hosman, Tommy",
+    "Allcroft, Shane",
+    "Acosta, Alexander",
+    "Nicolas, Claire",
+    "Rubin, Daniel",
+    "Donoghue, John",
+    "Vargas-Irwin, Carlos",
+    "Hochberg, Leigh"
+  ],
+  "EthicsApprovals": [
+    "This research was conducted under an Investigational Device Exemption granted by the US Food and Drug Administration (IDE #G090003; CAUTION: Investigational device. Limited by Federal law to investigational use) and with approval from the Institutional Review Boards of Massachusetts General Hospital (#2009P000505), the Providence VA Medical Center, and Brown University."
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.37pvmcw08",
+    "https://doi.org/10.1073/pnas.2537457123",
+    "https://doi.org/10.64898/2026.04.24.720491",
+    "https://github.com/jgusman/anthropomorphicity"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.37pvmcw08",
+      "DOI": "10.5061/dryad.37pvmcw08",
+      "Version": "2"
+    }
+  ],
+  "HowToAcknowledge": "Please cite Gusman et al. (2026), PNAS (doi:10.1073/pnas.2537457123) and Dryad doi:10.5061/dryad.37pvmcw08."
+}

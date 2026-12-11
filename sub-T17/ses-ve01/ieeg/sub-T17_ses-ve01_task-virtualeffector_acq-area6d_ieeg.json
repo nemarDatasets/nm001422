@@ -1,0 +1,20 @@
+{
+  "TaskName": "virtualeffector",
+  "TaskDescription": "Anthropomorphicity effector-observation/attempted-movement task (VE, cortical area 6d) in BrainGate2 participant T17.",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "SpikeSortedFiringRate": {
+      "BinSizeMs": 20,
+      "Note": "Offline spike-sorted single-unit firing rates binned in 20 ms steps (50 Hz) from cortical area 6d."
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 5940.52,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 53,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

@@ -1,0 +1,20 @@
+{
+  "TaskName": "naivejittereddots",
+  "TaskDescription": "Anthropomorphicity effector-observation/attempted-movement task (NaiveJD, cortical area 6d) in BrainGate2 participant T11.",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "SpikeSortedFiringRate": {
+      "BinSizeMs": 20,
+      "Note": "Offline spike-sorted single-unit firing rates binned in 20 ms steps (50 Hz) from cortical area 6d."
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 4879.82,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 104,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

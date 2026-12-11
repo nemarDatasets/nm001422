@@ -1,0 +1,58 @@
+{
+  "onset": {
+    "Description": "Stimulus presentation onset relative to recording start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Trial duration from presentation to end of hold",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Trial condition combining scenario (Active/Passive), effector, and grip",
+    "Levels": {
+      "passive_jittered_pinch": "Scenario=Passive, Effector=Jittered, Grip=Pinch",
+      "passive_jittered_power": "Scenario=Passive, Effector=Jittered, Grip=Power",
+      "passive_empty_relax": "Scenario=Passive, Effector=Empty, Grip=Relax",
+      "passive_eff_14_pinch": "Scenario=Passive, Effector=eff_14, Grip=Pinch",
+      "passive_eff_14_power": "Scenario=Passive, Effector=eff_14, Grip=Power",
+      "passive_non_jittered_pinch": "Scenario=Passive, Effector=Non-Jittered, Grip=Pinch",
+      "passive_non_jittered_power": "Scenario=Passive, Effector=Non-Jittered, Grip=Power",
+      "passive_human_pinch": "Scenario=Passive, Effector=Human, Grip=Pinch",
+      "passive_human_power": "Scenario=Passive, Effector=Human, Grip=Power",
+      "active_jittered_pinch": "Scenario=Active, Effector=Jittered, Grip=Pinch",
+      "active_empty_relax": "Scenario=Active, Effector=Empty, Grip=Relax",
+      "active_empty_pinch": "Scenario=Active, Effector=Empty, Grip=Pinch",
+      "active_semi_jittered_pinch": "Scenario=Active, Effector=Semi-Jittered, Grip=Pinch",
+      "active_human_power": "Scenario=Active, Effector=Human, Grip=Power",
+      "active_jittered_power": "Scenario=Active, Effector=Jittered, Grip=Power",
+      "active_semi_jittered_power": "Scenario=Active, Effector=Semi-Jittered, Grip=Power",
+      "active_human_pinch": "Scenario=Active, Effector=Human, Grip=Pinch",
+      "active_empty_power": "Scenario=Active, Effector=Empty, Grip=Power",
+      "active_non_jittered_power": "Scenario=Active, Effector=Non-Jittered, Grip=Power",
+      "active_non_jittered_pinch": "Scenario=Active, Effector=Non-Jittered, Grip=Pinch",
+      "passive_empty_power": "Scenario=Passive, Effector=Empty, Grip=Power",
+      "passive_semi_jittered_power": "Scenario=Passive, Effector=Semi-Jittered, Grip=Power",
+      "passive_empty_pinch": "Scenario=Passive, Effector=Empty, Grip=Pinch",
+      "passive_semi_jittered_pinch": "Scenario=Passive, Effector=Semi-Jittered, Grip=Pinch"
+    }
+  },
+  "go_cue_onset": {
+    "Description": "Go cue / movement onset timestamp",
+    "Units": "s"
+  },
+  "block_num": {
+    "Description": "Acquisition block number"
+  },
+  "grip": {
+    "Description": "Grip type (Power, Pinch, or Relax)"
+  },
+  "scenario": {
+    "Description": "Task scenario (Active or Passive)"
+  },
+  "effector": {
+    "Description": "Visual effector / stimulus condition"
+  },
+  "ars_rating": {
+    "Description": "Anthropomorphicity Rating Scale score (1-4) when collected"
+  }
+}

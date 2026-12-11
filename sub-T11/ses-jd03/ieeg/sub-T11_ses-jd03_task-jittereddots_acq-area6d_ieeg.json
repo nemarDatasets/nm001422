@@ -1,0 +1,20 @@
+{
+  "TaskName": "jittereddots",
+  "TaskDescription": "Anthropomorphicity effector-observation/attempted-movement task (JD, cortical area 6d) in BrainGate2 participant T11.",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "SpikeSortedFiringRate": {
+      "BinSizeMs": 20,
+      "Note": "Offline spike-sorted single-unit firing rates binned in 20 ms steps (50 Hz) from cortical area 6d."
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 5389.46,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 94,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

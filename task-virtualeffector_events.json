@@ -1,0 +1,56 @@
+{
+  "onset": {
+    "Description": "Stimulus presentation onset relative to recording start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Trial duration from presentation to end of hold",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Trial condition combining scenario (Active/Passive), effector, and grip",
+    "Levels": {
+      "active_empty_pinch": "Scenario=Active, Effector=Empty, Grip=Pinch",
+      "active_robotclaw_power": "Scenario=Active, Effector=RobotClaw, Grip=Power",
+      "active_robotclaw_pinch": "Scenario=Active, Effector=RobotClaw, Grip=Pinch",
+      "active_cube_power": "Scenario=Active, Effector=Cube, Grip=Power",
+      "active_robothand_pinch": "Scenario=Active, Effector=RobotHand, Grip=Pinch",
+      "active_empty_power": "Scenario=Active, Effector=Empty, Grip=Power",
+      "active_human_pinch": "Scenario=Active, Effector=Human, Grip=Pinch",
+      "active_empty_relax": "Scenario=Active, Effector=Empty, Grip=Relax",
+      "active_robothand_power": "Scenario=Active, Effector=RobotHand, Grip=Power",
+      "active_human_power": "Scenario=Active, Effector=Human, Grip=Power",
+      "active_cube_pinch": "Scenario=Active, Effector=Cube, Grip=Pinch",
+      "passive_robothand_pinch": "Scenario=Passive, Effector=RobotHand, Grip=Pinch",
+      "passive_robotclaw_power": "Scenario=Passive, Effector=RobotClaw, Grip=Power",
+      "passive_cube_pinch": "Scenario=Passive, Effector=Cube, Grip=Pinch",
+      "passive_cube_power": "Scenario=Passive, Effector=Cube, Grip=Power",
+      "passive_empty_relax": "Scenario=Passive, Effector=Empty, Grip=Relax",
+      "passive_empty_power": "Scenario=Passive, Effector=Empty, Grip=Power",
+      "passive_robotclaw_pinch": "Scenario=Passive, Effector=RobotClaw, Grip=Pinch",
+      "passive_robothand_power": "Scenario=Passive, Effector=RobotHand, Grip=Power",
+      "passive_empty_pinch": "Scenario=Passive, Effector=Empty, Grip=Pinch",
+      "passive_human_power": "Scenario=Passive, Effector=Human, Grip=Power",
+      "passive_human_pinch": "Scenario=Passive, Effector=Human, Grip=Pinch"
+    }
+  },
+  "go_cue_onset": {
+    "Description": "Go cue / movement onset timestamp",
+    "Units": "s"
+  },
+  "block_num": {
+    "Description": "Acquisition block number"
+  },
+  "grip": {
+    "Description": "Grip type (Power, Pinch, or Relax)"
+  },
+  "scenario": {
+    "Description": "Task scenario (Active or Passive)"
+  },
+  "effector": {
+    "Description": "Visual effector / stimulus condition"
+  },
+  "ars_rating": {
+    "Description": "Anthropomorphicity Rating Scale score (1-4) when collected"
+  }
+}
