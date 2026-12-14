@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001422-blue)](https://doi.org/10.82901/nemar.nm001422)
+
 # Data from: Observation-related activity in the human motor cortex increases with effector anthropomorphicity
 
 ## What this dataset is
