@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Data from: Observation-related activity in the human motor cortex increases with effector anthropomorphicity",
-  "description": "Intracortical single-unit firing-rate recordings (20 ms bins, 50 Hz) from two participants in the BrainGate2 pilot clinical trial. Recordings were made during Jittered Dots, Naive Jittered Dots, and Virtual Effector observation and attempted-movement tasks, and were used to study how observation-related activity in human motor cortex varies with effector anthropomorphicity. The BIDS iEEG derivative contains 11 recordings across 9 sessions, about 15.5 hours in total, with trial events and ratings.",
-  "methods_description": "Offline spike-sorted single-unit activity was recorded with intracortical arrays (including areas 6d and 6v in participant T17) during observation and attempted-movement tasks. Firing rates were binned at 20 ms (50 Hz) and converted from MATLAB files to BrainVision format, with trial presentation, go, and hold events and ARS ratings exported to events.tsv files.",
+  "description": "Intracortical single-unit firing-rate recordings (20 ms bins, 50 Hz) from two participants in the BrainGate2 pilot clinical trial. Recordings were made during observation and attempted-movement tasks (Jittered Dots, Naive Jittered Dots, Virtual Effector), which were used to study how observation-related activity in human motor cortex varies with effector anthropomorphicity. The BIDS iEEG derivative contains 11 recordings across 9 sessions (about 15.5 hours) with trial events and ratings.",
+  "methods_description": "Offline spike-sorted single-unit activity recorded intracortically from motor cortex (areas 6d and 6v in one participant) in BrainGate2 trial participants. Firing rates were binned at 20 ms and converted to BrainVision format, with trial presentation, go, and hold events and ARS ratings in events.tsv files.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -172,7 +172,7 @@
   },
   "keywords": [
     {
-      "term": "intracortical recordings"
+      "term": "intracortical recording"
     },
     {
       "term": "single-unit activity"
@@ -190,9 +190,6 @@
     },
     {
       "term": "BrainGate2"
-    },
-    {
-      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -209,7 +206,7 @@
     {
       "identifier": "10.64898/2026.04.24.720491",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001422",
@@ -237,7 +234,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "0c8dcdcdf54cadd4042f47988caa8b87097bc0bb7e7d0939e78aa6a5db5cb83b"
+  "source_hash": "41e456db4384dde644b7cad93069476b7d12682bddad636c9cfaee15cdb01b84"
 }
